@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+/* Soft cream pixel-dot background matching the banner */
+body {
+  background-color: #353358;
+  background-image: radial-gradient(#353358 1px, transparent 1px);
+  background-size: 16px 16px;
+  font-family: "Courier New", Courier, monospace;
+  color: #4b5c7c;
+  margin: 12px 0;
+}
+
+/* Boxy main container */
+#container {
+  width: 920px;
+  margin: 0 auto;
+  background-color: #faf7f0;
+  border: 3px solid #353358;
+  border-radius: 0;
+  padding: 10px;
+  box-shadow: 5px 5px 0px #b9c5df;
+}
+
+/* Custom banner image container */
+.banner {
+  border-radius: 0;
+  border: 2px solid #353358;
+  margin-bottom: 8px;
+  padding: 0;
+  line-height: 0;
+  background-color: #f5f2e9;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Three columns with compact spacing */
+.columns {
+  display: grid;
+  grid-template-columns: 205px 1fr 205px;
+  gap: 8px;
+  align-items: start;
+}
+
+/* Compact boxy widgets */
+.box {
+  background-color: #ffffff;
+  border: 2px solid #353358;
+  border-radius: 0;
+  padding: 9px;
+  margin-bottom: 8px;
+  box-shadow: 3px 3px 0px #d6def0;
+}
+
+/* Pixel headings */
+h2, h3 {
+  color: #2b2942;
+  font-family: 'Silkscreen', "Courier New", monospace;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 7px;
+  border-bottom: 2px solid #9ab8e8;
+  padding-bottom: 4px;
+}
+
+h2 {
+  font-size: 1.25em;
+}
+
+h3 {
+  font-size: 0.95em;
+}
+
+/* Status box */
+.status-box {
+  background-color: #eef4fc;
+  border: 1px solid #6b769e;
+  border-radius: 0;
+  padding: 6px;
+  font-size: 0.9em;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+/* Images inside boxes */
+.box-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 6px auto 0;
+  border-radius: 0;
+  border: 1px solid #353358;
+}
+
+.small-image-left {
+  float: left;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  margin-right: 8px;
+  margin-bottom: 2px;
+  border-radius: 0;
+  border: 1px solid #353358;
+}
+
+/* Calendar */
+.calendar-month {
+  text-align: center;
+  font-weight: bold;
+  color: #353358;
+  margin: 0 0 5px;
+  font-size: 0.9em;
+}
+
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78em;
+  text-align: center;
+}
+
+.calendar th,
+.calendar td {
+  border: 1px solid #b5c2de;
+  padding: 2px;
+}
+
+.calendar th {
+  background-color: #dce8fa;
+  color: #2b2942;
+}
+
+.calendar .today {
+  background-color: #88a8e0;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Moon widget */
+.centered {
+  text-align: center;
+}
+
+.moon-circle {
+  width: 72px;
+  height: 72px;
+  margin: 6px auto;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #2b2942 65%, #f5f2e9 65%);
+  border: 2px solid #353358;
+}
+
+.small-text {
+  font-size: 0.8em;
+  color: #5a5870;
+  margin: 4px 0 0;
+}
+
+/* Navigation menu */
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-list li {
+  margin-bottom: 4px;
+  border-bottom: 1px solid #dde3f0;
+  padding-bottom: 3px;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: #353358;
+  font-weight: bold;
+  font-size: 0.92em;
+}
+
+.menu-list a:hover {
+  color: #5b79b8;
+  text-decoration: underline;
+}
+
+/* Cloud-blue updates box */
+.accent-box {
+  background-color: #353358;
+  color: #f5f2e9;
+  border: 2px solid #353358;
+  box-shadow: 3px 3px 0px #9ab8e8;
+}
+
+.accent-box h3 {
+  color: #c8dcfa;
+  border-bottom-color: #7c8cb8;
+}
+
+/* Button row */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.button-row img {
+  width: 88px;
+  height: 31px;
+  object-fit: cover;
+  border: 1px solid #353358;
+}
+
+.date {
+  font-size: 0.85em;
+  color: #5a5870;
+  margin-top: -2px;
+}
