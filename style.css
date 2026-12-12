@@ -197,20 +197,52 @@ h3 {
   border-bottom-color: #7c8cb8;
 }
 
-/* Button row */
-.button-row {
+.polaroid-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 12px;
+  align-items: flex-start;
 }
 
-.button-row img {
-  width: 88px;
-  height: 31px;
+.polaroid {
+  width: 96px;
+  margin: 0;
+  padding: 6px 6px 16px 6px;
+  background-color: #fffdf7;
+  border: 2px solid #1e2749;
+  box-shadow: 2px 2px 0 #1e2749;
+  text-align: center;
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  border: 1px solid #353358;
+  image-rendering: auto;
+  border: 1px solid #1e2749;
 }
 
+.polaroid figcaption {
+  margin-top: 6px;
+  font-size: 0.72em;
+  line-height: 1.2;
+  color: #1e2749;
+  word-wrap: break-word;
+}
+
+/* Speelse lichte kanteling per polaroid */
+.polaroid:nth-child(odd) {
+  transform: rotate(-1.5deg);
+}
+
+.polaroid:nth-child(even) {
+  transform: rotate(1.5deg);
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) translateY(-2px);
+}
 .date {
   font-size: 0.85em;
   color: #5a5870;
